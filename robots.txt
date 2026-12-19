@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://syntax13.my.id/sitemap.xml

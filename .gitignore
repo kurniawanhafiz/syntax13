@@ -1,0 +1,15 @@
+# Foto mentah (besar) tidak ikut ke GitHub
+foto-asli/
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Vercel dan Python
+.vercel/
+__pycache__/
+*.pyc
+.env
